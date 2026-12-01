@@ -1,0 +1,16 @@
+Agricultural drought hazard and revenue at risk in Germany: code and processed results
+Copyright 2026 Haniyeh Salmani, Majid Niazkar, Amirhossein Taherifar and Carlos Dionisio Perez Blanco
+
+This repository builds on CLIMAAX/DROUGHTS (https://github.com/CLIMAAX/DROUGHTS),
+commit e463b94e7672d6c17c66c6e3e4ca5e2f3d1cd500, licensed Apache-2.0 OR CC-BY-4.0.
+The CLIMAAX agricultural drought workflow was written by Andrea Rivosecchi (CMCC).
+
+Files derived from CLIMAAX/DROUGHTS:
+- Germany_CLIMAAX_Agricultural_Drought_Hazard.ipynb: modified version of
+  02_agriculture_drought/AGRICULTURE_DROUGHT_Hazard.ipynb. The changes are described
+  at the top of the notebook and in README.md.
+- Germany_CLIMAAX_Agricultural_Drought_Risk.ipynb: follows the risk notebooks in
+  02_agriculture_drought; the differences are listed at the top of the notebook.
+- crop_table.csv: unchanged copy of 02_agriculture_drought/crop_table.csv.
+- crop_table_germany.csv: crop_table.csv with sowing, harvest and stage dates
+  derived from DWD phenological observations.

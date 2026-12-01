@@ -1,0 +1,23 @@
+# Input data (see data/README.md)
+data/*
+!data/README.md
+
+# Large or rebuilt results (see results_germany/README.md)
+results_germany/cases/
+results_germany/methodological_ablation/*.nc
+results_germany/climaax_climatology_reference/
+results_germany/maps/
+results_germany/paper_figures/
+results_germany/dwd_observed/station_tables/
+results_germany/dwd_observed/gridded_forcing/
+*.partial
+*.partial.*
+figures_900dpi/
+
+# Credentials: never commit
+.cdsapirc
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

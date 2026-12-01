@@ -1,0 +1,7 @@
+variable,stations_in_file,stations_without_metadata,stations_used,values_removed_by_qc,mean_value,min_yearly_median_stations_per_day,median_value
+precip,4837,0,4834,0,2.236,2069,
+tmax,831,0,718,0,,468,14.0
+tmin,831,0,718,0,,468,5.5
+rh,831,0,750,4,,490,80.0
+wind,831,0,363,0,,187,3.1
+rad,53,0,53,3,,25,9.05

@@ -1,0 +1,58 @@
+prod_veg,item,unit_kg,n_years,mean_price,price_eur_per_t
+06199100,Apricots: all varieties - prices per 100 kg,100.0,10,251.13399999999996,2511.3399999999997
+04199910,Asparagus: all qualities - prices per 100 kg,100.0,10,513.137,5131.369999999999
+01300000,Barley - prices per 100 kg,100.0,9,17.916666666666668,179.16666666666669
+04199905,Beetroot - prices per 100 kg,100.0,10,45.370999999999995,453.7099999999999
+06199300,Blackcurrants - prices per 100 kg,100.0,10,384.10900000000004,3841.0900000000006
+04199909,Brussels sprouts: all qualities - prices per 100 kg,100.0,10,76.465,764.65
+04199904,Capsicum (under glass) - prices per 100 kg,100.0,10,249.21699999999996,2492.1699999999996
+04195000,Carrots: all qualities - prices per 100 kg,100.0,10,33.155,331.55
+04110000,Cauliflowers: all qualities - prices per 100 kg,100.0,10,63.386,633.86
+04199912,Celeriac: all qualities - prices per 100 kg,100.0,10,56.230000000000004,562.3000000000001
+06191200,Cherries: sour cherries - prices per 100 kg,100.0,10,203.285,2032.85
+06191100,Cherries: sweet cherries - prices per 100 kg,100.0,10,334.73699999999997,3347.3699999999994
+04199902,Chicory in the open - prices per 100 kg,100.0,10,151.109,1511.09
+04199911,Courgettes - prices per 100 kg,100.0,10,73.17500000000001,731.7500000000001
+04194100,Cucumbers in the open: all qualities - prices per 100 kg,100.0,10,111.989,1119.89
+04194200,Cucumbers under glass: all qualities - prices per 100 kg,100.0,10,65.37899999999999,653.79
+04199901,Cultivated mushrooms: all qualities - prices per 100 kg,100.0,10,269.8,2698.0
+06110000,Dessert apples: all varieties - prices per 100 kg,100.0,10,56.182,561.82
+06410000,Dessert grapes: all varieties - prices per 100 kg,100.0,9,154.21555555555557,1542.1555555555556
+06120000,Dessert pears: all varieties - prices per 100 kg,100.0,10,74.939,749.39
+01120000,Durum wheat - prices per 100 kg,100.0,7,30.97142857142857,309.7142857142857
+05110000,Early potatoes - prices per 100 kg,100.0,10,47.481,474.81
+01310000,Feed barley - prices per 100 kg,100.0,10,17.156,171.56
+04197000,Green beans - prices per 100 kg,100.0,10,128.98000000000002,1289.8000000000002
+04198100,Green beans: all qualities - prices per 100 kg,100.0,10,234.02800000000002,2340.28
+04199000,Green peas: all qualities - prices per 100 kg,100.0,10,202.37199999999999,2023.72
+02920000,Hops: all varieties - prices per 100 kg,100.0,10,578.49,5784.9
+04199907,Kohlrabi - prices per 100 kg,100.0,10,59.294999999999995,592.9499999999999
+04199903,Leeks in the open - prices per 100 kg,100.0,10,89.131,891.31
+04192100,Lettuce in the open: all qualities - prices per 100 kg,100.0,10,102.24699999999999,1022.4699999999998
+04192200,Lettuce under glass: all qualities - prices per 100 kg,100.0,10,151.71300000000002,1517.1300000000003
+05120000,Main crop potatoes - prices per 100 kg,100.0,10,20.756,207.56
+01500000,Maize - prices per 100 kg,100.0,10,19.032999999999998,190.32999999999996
+01320000,Malting barley - prices per 100 kg,100.0,10,22.421,224.21
+01400000,Oats - prices per 100 kg,100.0,10,17.567,175.67
+04196000,Onions: all qualities - prices per 100 kg,100.0,10,27.357999999999997,273.58
+06130000,Peaches: all varieties - prices per 100 kg,100.0,10,173.576,1735.76
+06192000,Plums: all varieties  - prices per 100 kg,100.0,10,87.61800000000002,876.1800000000003
+04199908,Radish - prices per 100 kg,100.0,10,106.15100000000002,1061.5100000000002
+02110000,Rape - prices per 100 kg,100.0,10,42.765,427.65
+06199200,Raspberries - prices per 100 kg,100.0,10,789.345,7893.45
+04191200,Red cabbage: all qualities - prices per 100 kg,100.0,10,33.137,331.37
+01200000,Rye - prices per 100 kg,100.0,10,16.529999999999998,165.29999999999995
+04191300,Savoy cabbage: all qualities - prices per 100 kg,100.0,10,47.803999999999995,478.0399999999999
+01110000,Soft wheat - prices per 100 kg,100.0,10,19.973999999999997,199.73999999999995
+02130000,Soya - prices per 100 kg,100.0,7,46.03571428571429,460.3571428571429
+04193000,Spinach - prices per 100 kg,100.0,10,180.467,1804.67
+06193100,Strawberries in the open - prices per 100 kg,100.0,10,265.588,2655.88
+06193200,Strawberries under glass - prices per 100 kg,100.0,5,406.854,4068.54
+06193000,Strawberries: all types of production - prices per 100 kg,100.0,10,288.74999999999994,2887.4999999999995
+02400000,Sugar beet: unit value - prices per 1000 kg,1000.0,8,35.5125,35.5125
+02120000,Sunflowers - prices per 100 kg,100.0,8,35.97875,359.7875
+04121000,Tomatoes in the open: all qualities - prices per 100 kg,100.0,10,104.83,1048.3
+04122000,Tomatoes under glass: all qualities - prices per 100 kg,100.0,10,209.685,2096.85
+01920000,Triticale - prices per 100 kg,100.0,10,17.320999999999998,173.20999999999995
+06194110,Walnuts - prices per 100 kg,100.0,10,361.537,3615.37
+04191100,White cabbage: all qualities - prices per 100 kg,100.0,10,27.669,276.69

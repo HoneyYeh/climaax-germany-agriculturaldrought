@@ -1,0 +1,110 @@
+{
+  "workflow": "Germany annual CLIMAAX-based agricultural drought extension",
+  "source_notebook": "CLIMAAX AGRICULTURE_DROUGHT_Hazard.ipynb (uploaded user version)",
+  "geometry_source": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_10M_2021_4326_LEVL_0.geojson",
+  "region": "DE",
+  "bbox": [
+    5.7770850000000005,
+    47.170113999000044,
+    15.133550726000044,
+    55.154277179000054
+  ],
+  "periods": [
+    [
+      2025,
+      2044
+    ],
+    [
+      2045,
+      2064
+    ],
+    [
+      2081,
+      2100
+    ]
+  ],
+  "scenarios": [
+    [
+      "rcp_2_6",
+      "rcp26"
+    ],
+    [
+      "rcp_4_5",
+      "rcp45"
+    ],
+    [
+      "rcp_8_5",
+      "rcp85"
+    ]
+  ],
+  "models": [
+    [
+      "ncc_noresm1_m",
+      "gerics_remo2015",
+      "NCC-NorESM1-M",
+      "GERICS-REMO2015"
+    ],
+    [
+      "mpi_m_mpi_esm_lr",
+      "smhi_rca4",
+      "MPI-M-MPI-ESM-LR",
+      "SMHI-RCA4"
+    ],
+    [
+      "cnrm_cerfacs_cm5",
+      "knmi_racmo22e",
+      "CNRM-CERFACS-CNRM-CM5",
+      "KNMI-RACMO22E"
+    ],
+    [
+      "cnrm_cerfacs_cm5",
+      "cnrm_aladin63",
+      "CNRM-CERFACS-CNRM-CM5",
+      "CNRM-ALADIN63"
+    ],
+    [
+      "ncc_noresm1_m",
+      "smhi_rca4",
+      "NCC-NorESM1-M",
+      "SMHI-RCA4"
+    ]
+  ],
+  "crops": [
+    "wheat",
+    "maize",
+    "rapeseed",
+    "barley",
+    "potato",
+    "sugar_beet",
+    "sunflower",
+    "soybean"
+  ],
+  "variables": {
+    "10m_wind_speed": "sfcWind",
+    "2m_relative_humidity": "hurs",
+    "maximum_2m_temperature_in_the_last_24_hours": "tasmax",
+    "mean_precipitation_flux": "pr",
+    "minimum_2m_temperature_in_the_last_24_hours": "tasmin",
+    "surface_solar_radiation_downwards": "rsds"
+  },
+  "download_missing": true,
+  "skip_completed_cases": true,
+  "case_limit": null,
+  "albedo": 0.23,
+  "off_season_kc_mode": "kc_initial",
+  "calendar_harmonization": "per-year 365-day interpolation; annual rainfall depth conserved",
+  "growth_year": "harvest year, winter first-year missing",
+  "implementation_version": "2026-10-20-annual-v2-seasonend",
+  "software_versions": {
+    "python": "3.12.14",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "xarray": "2024.6.0",
+    "geopandas": "1.0.1",
+    "rasterio": "1.3.10"
+  },
+  "model_signature": "a4a79e3c105a7c84655caf82ff294a247102e404a8e8a3b7afd727804693e892",
+  "parameters_source": "crop_table_Germany.csv",
+  "crop_table_sha256": "46b66c36be5451c0d8d880a10bfa8f02368e0bb7f9dc64b562fefe5c74b45611",
+  "source_NOTE": "exploratory potential rainfed water-limitation loss; not Germany crop-yield validation"
+}

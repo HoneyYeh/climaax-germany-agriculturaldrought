@@ -1,0 +1,9 @@
+crop,old_start,old_end,source,new_start,new_end,sowing_iqr_days,harvest_iqr_days,n_stations_sowing,sowing,harvest,end_stage1,end_stage2,end_stage3,old_f1,old_f2,old_f3,old_f4,new_f1,new_f2,new_f3,new_f4,old_start_date,old_end_date,new_start_date,new_end_date
+wheat,289,259,DWD phenology,281.0,215.0,15.0,16.0,1651.0,10 Bestellung Beginn,24 Ernte,15 Schossen Beginn,18 Ährenschieben Beginn,19 Milchreife Beginn,0.47761194,0.223880597,0.223880597,0.074626866,0.6589,0.1204,0.1003,0.1204,16 Oct,16 Sep,08 Oct,03 Aug
+maize,106,256,DWD phenology,117.0,269.0,11.0,19.0,1653.0,10 Bestellung Beginn,24 Ernte,67 Längenwachstum Beginn,65 Fahnenschieben Beginn,20 Teigreife Beginn,0.2,0.2,0.266666667,0.333333333,0.2829,0.2368,0.3092,0.1711,16 Apr,13 Sep,27 Apr,26 Sep
+rapeseed,122,302,DWD phenology,237.0,205.0,9.0,12.0,1479.0,10 Bestellung Beginn,24 Ernte,67 Längenwachstum Beginn,5 Blüte Beginn,,0.2,0.4,0.2,0.2,0.6456,0.0841,0.1351,0.1352,02 May,29 Oct,25 Aug,24 Jul
+barley,289,259,DWD phenology,265.0,192.0,10.0,13.0,1621.0,10 Bestellung Beginn,24 Ernte,15 Schossen Beginn,18 Ährenschieben Beginn,21 Gelbreife Beginn,0.47761194,0.223880597,0.223880597,0.074626866,0.7055,0.0856,0.1473,0.0616,16 Oct,16 Sep,22 Sep,11 Jul
+potato,92,237,CLIMAAX (no usable DWD sowing/harvest),,,,,,,,,,,,,,,,,,,02 Apr,25 Aug,,
+sugar_beet,136,331,DWD phenology,95.0,283.0,15.0,23.0,824.0,10 Bestellung Beginn,24 Ernte,,13 Bestand geschlossen,,0.277777777,0.222222222,0.277777777,0.222222222,0.198,0.1584,0.3576,0.286,16 May,27 Nov,05 Apr,10 Oct
+sunflower,122,252,DWD phenology,109.0,267.0,17.0,22.0,493.0,10 Bestellung Beginn,24 Ernte,,5 Blüte Beginn,,0.192307692,0.269230769,0.346153846,0.192307692,0.2215,0.3101,0.3011,0.1673,02 May,09 Sep,19 Apr,24 Sep
+soybean,122,272,CLIMAAX (no usable DWD sowing/harvest),,,,,,,,,,,,,,,,,,,02 May,29 Sep,,

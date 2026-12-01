@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and the archived version of this repository."
+type: software
+title: "Agricultural drought hazard and revenue at risk in Germany: code and processed results"
+version: "1.0.0"
+abstract: >-
+  Modified CLIMAAX agricultural drought hazard and risk notebooks, scripts and processed results
+  for eight rainfed crops in Germany, comparing the default workflow with runs driven by DWD
+  station weather and DWD crop phenology (2000-2024) and EURO-CORDEX projections.
+authors:
+  - family-names: Salmani
+    given-names: Haniyeh
+    affiliation: "IMDEA Water Institute; University of Alcalá"
+    orcid: "https://orcid.org/0009-0003-7456-1767"
+  - family-names: Niazkar
+    given-names: Majid
+    affiliation: "Euro-Mediterranean Center on Climate Change; Ca' Foscari University of Venice"
+  - family-names: Taherifar
+    given-names: Amirhossein
+    affiliation: "University of Alcalá"
+  - family-names: Perez Blanco
+    given-names: Carlos Dionisio
+    affiliation: "IMDEA Water Institute; Ca' Foscari University of Venice"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - agricultural drought
+  - crop water stress
+  - CLIMAAX
+  - crop calendar
+  - EURO-CORDEX
+  - revenue at risk
+  - Germany
+# After archiving, add the repository address and the DOI, for example:
+# repository-code: "https://github.com/<user>/<repository>"
+# doi: "10.5281/zenodo.<number>"
+references:
+  - type: software
+    title: "CLIMAAX/DROUGHTS: climate risk assessment workflows for drought"
+    authors:
+      - name: "CLIMAAX Contributors"
+    repository-code: "https://github.com/CLIMAAX/DROUGHTS"
+    commit: "e463b94e7672d6c17c66c6e3e4ca5e2f3d1cd500"
+    license:
+      - Apache-2.0
+      - CC-BY-4.0

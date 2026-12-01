@@ -1,0 +1,1 @@
+Observed yield = harvested production in EU standard humidity / area (apro_cpsh1, DE); identical to the published YLD_HUMD_EU_T_HA where available (2010-2024). Anomaly = 100*(Y - linear trend)/trend. Negative r: more simulated loss in years with lower observed yield.

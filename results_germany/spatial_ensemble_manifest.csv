@@ -1,0 +1,10 @@
+filename,period,rcp,n_members
+results_germany/ensemble/Germany_ensemble_rcp26_2025_2044.nc,2025-2044,rcp26,5
+results_germany/ensemble/Germany_ensemble_rcp45_2025_2044.nc,2025-2044,rcp45,5
+results_germany/ensemble/Germany_ensemble_rcp85_2025_2044.nc,2025-2044,rcp85,5
+results_germany/ensemble/Germany_ensemble_rcp26_2045_2064.nc,2045-2064,rcp26,5
+results_germany/ensemble/Germany_ensemble_rcp45_2045_2064.nc,2045-2064,rcp45,5
+results_germany/ensemble/Germany_ensemble_rcp85_2045_2064.nc,2045-2064,rcp85,5
+results_germany/ensemble/Germany_ensemble_rcp26_2081_2100.nc,2081-2100,rcp26,5
+results_germany/ensemble/Germany_ensemble_rcp45_2081_2100.nc,2081-2100,rcp45,5
+results_germany/ensemble/Germany_ensemble_rcp85_2081_2100.nc,2081-2100,rcp85,5

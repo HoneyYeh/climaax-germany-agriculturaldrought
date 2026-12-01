@@ -1,0 +1,9 @@
+crop,eurostat_item,n_years,price_eur_per_t,mapspam_code,mapspam_tech
+wheat,01110000: Soft wheat - prices per 100 kg,10,199.73999999999995,WHEA,R
+maize,01500000: Maize - prices per 100 kg,10,190.32999999999996,MAIZ,R
+rapeseed,02110000: Rape - prices per 100 kg,10,427.65,RAPE,R
+barley,01310000: Feed barley - prices per 100 kg,10,171.56,BARL,R
+potato,05120000: Main crop potatoes - prices per 100 kg,10,207.56,POTA,R
+sugar_beet,02400000: Sugar beet: unit value - prices per 1000 kg,8,35.5125,SUGB,R
+sunflower,02120000: Sunflowers - prices per 100 kg,8,359.7875,SUNF,R
+soybean,02130000: Soya - prices per 100 kg,7,460.3571428571429,SOYB,R
