@@ -229,7 +229,7 @@ a2.bar(x + 0.18, clim_b.loc[list(MODEL_SHORT), "et0_bias_pct"], width=0.36, colo
 a2.axhline(0, color="black", lw=0.5)
 a2.set_xticks(x); a2.set_xticklabels([MODEL_SHORT[m] for m in MODEL_SHORT], rotation=35, ha="right")
 a2.set_ylabel("Bias vs DWD (%)"); a2.set_title("(b) Climate input bias", loc="left"); a2.legend(frameon=False)
-handles = [Line2D([], [], marker="D", ls="", color="black", ms=4, label="DWD (observed)")] + \
+handles = [Line2D([], [], marker="D", ls="", color="black", ms=4, label="O (DWD-driven)")] + \
           [Line2D([], [], marker="o", ls="", color=c, ms=3.5, label=MODEL_SHORT[m]) for m, c in MODEL_COLOR.items()]
 a1.set_ylim(0, 58)
 a1.legend(handles=handles, frameon=False, loc="upper left", ncol=2, columnspacing=0.8, handletextpad=0.2)

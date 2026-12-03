@@ -1,0 +1,22 @@
+yield_series,comparison,n_districts,median_difference_r,share_more_negative_r_first,wilcoxon_p
+winter wheat,O vs E1,329,-0.0792,0.7781,0.0000
+winter wheat,O vs E1b,329,-0.0239,0.7173,0.0000
+winter wheat,E1b vs E1,329,-0.0549,0.7295,0.0000
+winter barley,O vs E1,318,-0.0161,0.5283,0.7012
+winter barley,O vs E1b,318,0.1152,0.1321,0.0000
+winter barley,E1b vs E1,318,-0.1311,0.7358,0.0000
+winter rape,O vs E1,297,-0.0723,0.6869,0.0000
+winter rape,O vs E1b,297,0.0238,0.3098,0.0000
+winter rape,E1b vs E1,297,-0.0978,0.7071,0.0000
+grain maize,O vs E1,177,-0.0473,0.7514,0.0000
+grain maize,O vs E1b,177,-0.0120,0.6158,0.0003
+grain maize,E1b vs E1,177,-0.0297,0.8305,0.0000
+silage maize,O vs E1,308,-0.0316,0.6688,0.0000
+silage maize,O vs E1b,308,0.0005,0.4968,0.3214
+silage maize,E1b vs E1,308,-0.0290,0.8604,0.0000
+potatoes,O vs E1,245,0.0000,0.0000,
+potatoes,O vs E1b,245,0.0000,0.4531,0.2809
+potatoes,E1b vs E1,245,-0.0000,0.5347,0.2809
+sugar beet,O vs E1,234,0.0023,0.4872,0.8316
+sugar beet,O vs E1b,234,0.0580,0.1154,0.0000
+sugar beet,E1b vs E1,234,-0.0546,0.7009,0.0000

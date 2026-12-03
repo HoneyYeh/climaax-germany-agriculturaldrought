@@ -1,0 +1,3 @@
+assumption,mapspam_rainfed_share_of_production,mapspam_rainfed_share_of_area,mapspam_yield_irrigated_over_rainfed,rainfed_area_share_2022,scaling_factor_k,potato_revenue_at_risk_O_MEUR,potato_scaled_MEUR,change_MEUR,total_8_crops_O_MEUR,total_scaled_MEUR
+equal yields,0.8405,0.8722,1.2948,0.5600,0.6662,772.0760,514.3921,-257.6839,2011.7890,1754.1051
+MapSPAM yield ratio,0.8405,0.8722,1.2948,0.5600,0.5897,772.0760,455.3279,-316.7481,2011.7890,1695.0409

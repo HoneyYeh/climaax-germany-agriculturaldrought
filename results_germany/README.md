@@ -1,9 +1,9 @@
 # Processed results
 
-Results of the hazard notebook, the risk notebook and the scripts, as used in the paper. Run names (O, E1, E2, E3, E4, A–D, S) follow Table 2 of the paper.
+Results of the hazard notebook, the risk notebook and the scripts, as used in the paper. Run names (O, E1, E1b, E2, E3, E3<sub>BA</sub>, E4, E4<sub>BA</sub>, E4<sub>shift</sub>, A–D, S) follow Table 2 of the paper.
 
 * Potential loss is the potential rainfed yield loss in percent, relative to a crop without water limitation. Changes are in percentage points (pp). Money is in million EUR (MEUR) or thousand EUR (kEUR), nominal prices.
-* Grids: the DWD runs, the ensemble means, `figure_data_germany.nc` and `risk/risk_maps.nc` use the regular 0.11° grid of the study (73 × 86 cells; `valid_mask` marks the 3719 cells of the study domain). The single CORDEX runs use the native EUR-11 grid of each model.
+* Grids: the DWD runs, the ensemble means, `figure_data_germany.nc`, `risk/risk_maps.nc` and the runs in `bias_adjustment/` use the regular 0.11° grid of the study (73 × 86 cells; `valid_mask` marks the 3719 cells of the study domain). The single CORDEX runs, including those in `shifted_calendar/`, use the native EUR-11 grid of each model.
 * Paths in `processing_manifest.csv`, `spatial_ensemble_manifest.csv` and `run_config.json` are relative to the repository folder. They were absolute paths on the computer of the authors; nothing else was changed in the result files.
 
 ## Top level
@@ -18,12 +18,14 @@ Results of the hazard notebook, the risk notebook and the scripts, as used in th
 | `processing_manifest.csv`, `spatial_ensemble_manifest.csv`, `run_config.json` | Provenance of the future runs |
 | `crop_parameters_original_selected.csv` | CLIMAAX crop parameters of the eight crops |
 
-## `dwd_observed/` (O, E1, E2 with DWD weather, S)
+## `dwd_observed/` (O, E1, E1b, E2 with DWD weather, S)
 
 | File | Content |
 |---|---|
 | `dwd_germany_calendar_2000_2024.nc` | O: yearly potential loss per crop (`yield_loss_pct`), annual ET₀ and precipitation, soil water capacity, thermal zone and cell mask |
 | `dwd_climaax_original_2000_2024.nc` | E1: as O, with the CLIMAAX crop calendar |
+| `dwd_germany_dates_climaax_fractions_2000_2024.nc` | E1b: as O, with the DWD sowing and harvest dates and the stage fractions of the CLIMAAX crop table |
+| `calendar_decomposition_O_E1b_E1.csv` | Potential loss and revenue at risk of O, E1b and E1 per crop, the parts of the difference O − E1 due to the dates and to the stage fractions, and the stage lengths of the three calendars (Table S4; `analysis/calendar_parameter_tests.py`) |
 | `*_climatology_repeated.nc` | E2: as O and E1, driven by the DWD mean year |
 | `dwd_annual_crop_summary.csv` | National potential loss per year and crop for both calendars (variants `germany_calendar` and `climaax_original`), with annual precipitation and ET₀ |
 | `dwd_period_crop_summary.csv` | 2000–2024 mean, interannual standard deviation and largest yearly loss |
@@ -31,7 +33,8 @@ Results of the hazard notebook, the risk notebook and the scripts, as used in th
 | `dwd_top5_loss_years.csv` | The five years with the largest loss per crop |
 | `dwd_station_qc_report.csv` | Stations and quality control per variable |
 | `dwd_station_metadata_downloaded.csv` | Station coordinates and heights from the DWD station description files |
-| `soil_awc_sensitivity.csv` | S: potential loss and revenue at risk with the soil water capacity × 0.8, × 1.0 and × 1.2 |
+| `parameter_sensitivity_pm20.csv` | S: potential loss and revenue at risk with the soil water capacity, the yield response factor and the maximum rooting depth × 0.8 and × 1.2, one at a time (Table 4; `analysis/calendar_parameter_tests.py`) |
+| `soil_awc_sensitivity.csv` | S: potential loss and revenue at risk with the soil water capacity × 0.8, × 1.0 and × 1.2 (`analysis/soil_awc_test.py`) |
 | `phenology/germany_crop_calendar_from_dwd.csv` | DWD and CLIMAAX crop calendars: sowing, harvest and stage ends (Table S1) |
 | `phenology/dwd_phenology_phase_summary.csv` | Median date, interquartile range and number of observations of every phase |
 | `phenology/dwd_phenology_server_files.txt` | The DWD phenology files used |
@@ -61,7 +64,7 @@ Results of the hazard notebook, the risk notebook and the scripts, as used in th
 | `dwd_climatology_reference_germany_calendar.nc` | As C, with the DWD calendar (not part of the chain A–D) |
 | `climaax_default_2000_2024__<GCM>__<RCM>.nc` | D: CLIMAAX default set-up, mean year of each CORDEX baseline, CLIMAAX calendar, original algorithm |
 | `climaax_default_member_crop.csv` | D: national potential loss per GCM–RCM pair and crop |
-| `climaax_default_decomposition.csv` | Potential loss of steps A–D and the change contributed by each step (Table 4) |
+| `climaax_default_decomposition.csv` | Potential loss of steps A–D and the change contributed by each step (Table 5) |
 
 ## `risk/`
 
@@ -72,8 +75,43 @@ Results of the hazard notebook, the risk notebook and the scripts, as used in th
 | `risk_present_dwd_annual.csv`, `risk_present_dwd_summary.csv` | Revenue at risk with O, per year and as a mean |
 | `risk_future_member.csv`, `risk_future_ensemble.csv`, `risk_future_all_crops_total.csv` | Future revenue at risk: extra loss relative to each model's 2000–2024 baseline, per run and for the ensemble |
 | `risk_maps.nc` | Production (t), present revenue at risk and future extra loss (kEUR) per grid cell |
-| `revenue_at_risk_by_configuration.csv`, `revenue_at_risk_by_configuration_members.csv`, `annual_revenue_by_config_MEUR.csv` | Revenue at risk of O, E1, E2, E3, C and D (Table 5; `analysis/revenue_comparison.py`) |
+| `revenue_at_risk_by_configuration.csv`, `revenue_at_risk_by_configuration_members.csv`, `annual_revenue_by_config_MEUR.csv` | Revenue at risk of O, E1, E2, E3, C and D (Table 6; `analysis/revenue_comparison.py`) |
 | `validation_vs_eurostat_yields.csv`, `validation_vs_eurostat_yields_README.txt`, `eurostat_yield_anomalies_pct.csv`, `eurostat_apro_cpsh1_DE_2000_2025.csv` | Simulated losses compared with detrended Eurostat yields (Table 3; `analysis/yield_comparison.py`) |
+| `scale_comparison_vs_eurostat.csv` | O, E1 and E1b compared with detrended Eurostat yields: correlations, SD ratio with bootstrap interval, slope, values of 2018 and Williams' test, for area- and value-weighted national losses (Tables 3 and S3; `analysis/scale_comparison.py`) |
+| `mapspam2020_germany_totals_by_technology.csv` | MapSPAM 2020 production and physical area of Germany by technology: all, irrigated and rainfed (`analysis/mapspam_germany_totals.py`) |
+| `potato_irrigation_bound.csv` | Potato and total revenue at risk if 56 % of the potato area is rainfed, for two yield assumptions (`analysis/potato_bound.py`) |
+
+## `bias_adjustment/` (E3<sub>BA</sub>, E4<sub>BA</sub>)
+
+Two GCM–RCM pairs, NorESM1-M/RCA4 and CNRM-CM5/RACMO22E, on the 0.11° grid (`analysis/bias_adjusted_cordex.py`).
+
+| File | Content |
+|---|---|
+| `E3_grid__<GCM>__<RCM>.nc`, `E4_grid__<GCM>__<RCM>.nc` | Yearly potential loss without adjustment: baseline 2000–2024 (E3) and RCP8.5 2081–2100 (E4) |
+| `E3_ba__<GCM>__<RCM>.nc`, `E4_ba__<GCM>__<RCM>.nc` | The same after quantile mapping to the gridded DWD data |
+| `bias_adjustment_national.csv` | National potential loss, interannual standard deviation, revenue at risk, precipitation and ET₀ per run and crop, with O for comparison |
+| `bias_adjustment_change.csv` | Change 2081–2100 relative to the baseline of the same run, without and with adjustment, and the additional revenue loss (Table S6) |
+
+## `shifted_calendar/` (E4<sub>shift</sub>)
+
+RCP8.5, 2081–2100, with the DWD crop calendar 14 days earlier (`analysis/shifted_calendar_2081_2100.py`).
+
+| File | Content |
+|---|---|
+| `2081_2100__rcp85__<GCM>__<RCM>__calendar_minus14d.nc` | Yearly potential loss with the earlier calendar, native grid of the model |
+| `shifted_calendar__<GCM>__<RCM>.csv` | Per crop: baseline loss, loss 2081–2100 with the frozen and with the earlier calendar, the changes, and the additional revenue loss |
+| `shifted_calendar_rcp85_2081_2100_members.csv`, `shifted_calendar_rcp85_2081_2100_ensemble.csv`, `shifted_calendar_rcp85_2081_2100_pair_totals.csv` | The five pairs together, the ensemble mean and range, and the totals of each pair (Table S7) |
+
+## `district_validation/` (comparison with district yields)
+
+District yields of Duden et al. (2024), 2000–2021 (`analysis/district_validation.py`, with the inputs in `analysis/district_data/`).
+
+| File | Content |
+|---|---|
+| `district_losses_O_E1_E1b_2000_2021.csv` | District potential loss of O, E1 and E1b per crop and year |
+| `district_validation_per_district.csv` | Pearson and Spearman correlations between the district loss and the detrended district yield, per district, yield series and run |
+| `district_validation_summary.csv` | Median and interquartile range of the correlations, share and number of districts with a negative correlation, and pooled correlations (Table S5) |
+| `district_validation_run_comparison.csv` | The runs compared district by district: median difference of the correlations, share of districts where the first run has the more negative correlation, and Wilcoxon p |
 
 ## Not included
 

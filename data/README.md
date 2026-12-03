@@ -41,3 +41,18 @@ Section 16b takes the station coordinates and heights from every one of these so
 ## DWD phenology (only to rebuild the crop calendar)
 
 Section 18 of the hazard notebook builds `crop_table_germany.csv` from the DWD phenological observations of crops (annual reporters, historical and recent). It runs only if `REBUILD_CROP_CALENDAR = True`; it then downloads the files into `data/dwd/phenology/`. The crop calendar used in the paper is `crop_table_germany.csv`; the DWD files it was built from are listed in `results_germany/dwd_observed/phenology/dwd_phenology_server_files.txt`.
+
+## District yields and NUTS-3 regions (comparison with district yields)
+
+`analysis/build_district_inputs.py` makes the files in `analysis/district_data/` from two files in `data/district/`:
+
+| In `data/district/` | Data set |
+|---|---|
+| `Final_data.csv` (18.9 MB) | Duden, C., Nacke, C. and Offermann, F.: Crop yields and area in Germany from 1979 to 2021 at a harmonized district-level, OpenAgrar, https://doi.org/10.3220/DATA20231117103252-0, 2023 (CC BY 4.0). OpenAgrar also has a later record with data up to 2024; the paper uses the record above. |
+| `NUTS_RG_03M_2021_4326_LEVL_3.geojson` (7.1 MB) | Eurostat GISCO: NUTS 2021, level 3, 1:3 million, EPSG:4326, https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_03M_2021_4326_LEVL_3.geojson (downloaded on 3 December 2026) |
+
+The files in `analysis/district_data/` are included in this repository, so `analysis/district_validation.py` also runs without these two files.
+
+## MapSPAM CSV archives (potato bound)
+
+`analysis/mapspam_germany_totals.py` reads `spam2020V2r2_global_production.csv.zip` and `spam2020V2r2_global_physical_area.csv.zip` from the MapSPAM 2020 record on Harvard Dataverse (https://doi.org/10.7910/DVN/SWPENT). Put them in `data/mapspam_csv/`. The script reads them without unpacking.
